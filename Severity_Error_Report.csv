@@ -1,0 +1,10 @@
+Severity,Category,Sheet,Issue,Count,Status
+High,Date Validation,Purchases,Purchase date is before user registration date,2,Requires Investigation
+Medium,KPI Validation,Sheet1,Registrations differs from numeric KPI register entry,1,Requires Review
+Medium,KPI Validation,Sheet1,Active Students differs from numeric KPI register entry,1,Requires Review
+Medium,KPI Validation,Sheet1,Feature Adoption (%) differs from numeric KPI register entry,1,Requires Review
+Medium,KPI Validation,Sheet1,Recording Usage (%) differs from numeric KPI register entry,1,Requires Review
+Medium,KPI Validation,Sheet1,Course Engagement (Hours) differs from numeric KPI register entry,1,Requires Review
+Medium,Data Availability,Sheet1,KPI data source information is missing,12,Requires Review
+Medium,Reconciliation,Not Available,Enrollment and payment datasets are unavailable,2,Not Verifiable
+Low,Missing Value Review,Video_Progress,Blank completed_on for an incomplete video; likely expected,1,No Correction Required Unless Business Rule Says Otherwise

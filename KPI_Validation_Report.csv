@@ -1,0 +1,11 @@
+KPI Name,Register Value,Calculated Value,Difference,Status
+Registrations,1.0,3.0,2.0,Mismatch - Review Required
+Active Students,1.0,3.0,2.0,Mismatch - Review Required
+Paid Students,3.0,3.0,0.0,Matched
+Learning Hours,0.49083333333333334,0.490833,-0.0,Matched
+Active Streak Users,1.0,1.0,0.0,Matched
+Course Completion (%),10.0,10.0,0.0,Matched
+DAU,1.0,1.0,0.0,Matched
+Feature Adoption (%),100.0,33.33,-66.67,Mismatch - Review Required
+Recording Usage (%),100.0,33.33,-66.67,Mismatch - Review Required
+Course Engagement (Hours),0.49083333333333334,0.163611,-0.327222,Mismatch - Review Required

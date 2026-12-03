@@ -1,0 +1,11 @@
+Child Table,Column,Parent Table,Invalid References,Status
+Modules,course_id,Courses,0,Passed
+Videos,module_id,Modules,0,Passed
+Purchases,user_id,Users,0,Passed
+Purchases,course_id,Courses,0,Passed
+Favorites,user_id,Users,0,Passed
+Favorites,course_id,Courses,0,Passed
+Video_Progress,user_id,Users,0,Passed
+Video_Progress,video_id,Videos,0,Passed
+User_Streaks,user_id,Users,0,Passed
+User_Streaks,course_id,Courses,0,Passed

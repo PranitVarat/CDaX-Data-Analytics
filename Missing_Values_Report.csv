@@ -1,0 +1,64 @@
+Sheet,Column,Total Rows,Missing Values,Status
+Users,id,3,0,Passed
+Users,role,3,0,Passed
+Users,is_active,3,0,Passed
+Users,is_email_verified,3,0,Passed
+Users,is_new_user,3,0,Passed
+Users,created_at,3,0,Passed
+Users,analytics_enabled,3,0,Passed
+Courses,id,7,0,Passed
+Courses,title,7,0,Passed
+Courses,category,7,0,Passed
+Courses,instructor,7,0,Passed
+Courses,instructor_id,7,0,Passed
+Courses,enrolled_students,7,0,Passed
+Courses,price,7,0,Passed
+Courses,discount_price,7,0,Passed
+Courses,rating,7,0,Passed
+Courses,total_ratings,7,0,Passed
+Courses,total_duration_sec,7,0,Passed
+Courses,level,7,0,Passed
+Courses,sub_category,7,0,Passed
+Courses,is_featured,7,0,Passed
+Courses,is_popular,7,0,Passed
+Courses,is_published,7,0,Passed
+Modules,id,33,0,Passed
+Modules,title,33,0,Passed
+Modules,course_id,33,0,Passed
+Modules,duration_sec,33,0,Passed
+Videos,id,30,0,Passed
+Videos,title,30,0,Passed
+Videos,module_id,30,0,Passed
+Videos,duration_sec,30,0,Passed
+Videos,display_order,30,0,Passed
+Videos,is_preview,30,0,Passed
+Purchases,id,5,0,Passed
+Purchases,purchased_on,5,0,Passed
+Purchases,course_id,5,0,Passed
+Purchases,user_id,5,0,Passed
+Favorites,id,4,0,Passed
+Favorites,created_at,4,0,Passed
+Favorites,course_id,4,0,Passed
+Favorites,user_id,4,0,Passed
+Video_Progress,id,4,0,Passed
+Video_Progress,user_id,4,0,Passed
+Video_Progress,video_id,4,0,Passed
+Video_Progress,completed,4,0,Passed
+Video_Progress,completed_on,4,1,Issue Found
+Video_Progress,last_position_seconds,4,0,Passed
+Video_Progress,watched_seconds,4,0,Passed
+User_Streaks,user_id,1,0,Passed
+User_Streaks,course_id,1,0,Passed
+User_Streaks,streak_date,1,0,Passed
+User_Streaks,watched_seconds,1,0,Passed
+User_Streaks,total_available_seconds,1,0,Passed
+User_Streaks,completed_videos_count,1,0,Passed
+User_Streaks,total_videos_count,1,0,Passed
+User_Streaks,progress_percentage,1,0,Passed
+User_Streaks,is_active_day,1,0,Passed
+Sheet1,Category,24,0,Passed
+Sheet1,KPI Name,24,0,Passed
+Sheet1,Formula,24,0,Passed
+Sheet1,Data Source,24,12,Issue Found
+Sheet1,Frequency,24,0,Passed
+Sheet1,Business Purpose,24,0,Passed
