@@ -1,0 +1,11 @@
+API Field,Data Type,Source Table,Purpose
+totalRegistrations,Integer,Users,Total registered students
+activeStudents,Integer,Users,Currently active students
+activeStudentRate,Float,Users,Percentage of active students
+totalPurchases,Integer,Purchases,Total purchase records
+purchasingStudents,Integer,Purchases,Distinct purchasing students
+purchaseConversionRate,Float,"Users, Purchases",Purchasing students divided by registrations
+learningHours,Float,Video_Progress,Total video-watching hours
+videoCompletionRate,Float,Video_Progress,Percentage of completed video progress records
+activeStreakUsers,Integer,User_Streaks,Distinct active streak users
+averageCourseRating,Float,Courses,Average course rating
